@@ -29,9 +29,20 @@ memorable than another screen recording.
    [earshot](https://github.com/Leonxlnx/earshot) for sound effects and a mix critique.
 5. **Package.** It writes the captions, the cover and the thumbnail. **Nothing is ever posted for you.**
 
-## Quick start
+## Install
 
-You need Python 3.9+, `pip install pillow`, and ffmpeg on your PATH.
+```sh
+npx skills add a3ro-dev/newsreel
+```
+
+This works with Claude Code, Codex, Cursor, Gemini CLI, Copilot, opencode and the other agents
+[skills](https://skills.sh) supports (`-g` installs it for your user, `-a claude-code` picks one agent). Then ask your
+agent for "a newsreel launch film for my project".
+
+You also need Python 3.9+, `pip install pillow`, and ffmpeg on your PATH.
+
+## Other ways in
+
 
 ```sh
 git clone https://github.com/a3ro-dev/newsreel
@@ -42,8 +53,8 @@ Then tell your agent:
 
 > Read newsreel/AGENTS.md and make a newsreel launch film for my project.
 
-**As a skill.** The repo is a skill folder (`SKILL.md` at its root). Clone it into your agent's skills folder, for
-example `~/.claude/skills/newsreel` or `~/.agents/skills/newsreel`, and ask for "a newsreel for my project".
+**Clone into a skills folder.** The repo itself is the skill (`SKILL.md` at its root), so
+`git clone https://github.com/a3ro-dev/newsreel ~/.claude/skills/newsreel` works too.
 
 **By hand.** Every step is a command: `python newsreel.py -h`.
 
