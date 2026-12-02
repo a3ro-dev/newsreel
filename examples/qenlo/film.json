@@ -1,0 +1,450 @@
+{
+ "title": "qenlo: the retro launch film",
+ "product": "qenlo",
+ "link": "github.com/a3ro-dev/qenlo",
+ "archive_query": "collection:prelinger AND mediatype:movies AND licenseurl:*publicdomain*",
+ "lines": [
+  {
+   "n": 1,
+   "text": "computers left the server room almost fifty years ago, and your AI's memory never did.",
+   "terms": [
+    "computer",
+    "computers",
+    "electronic computer",
+    "data processing"
+   ],
+   "things": [
+    "room-sized computer with spinning tape drives",
+    "operator at a mainframe console",
+    "punched cards feeding a reader"
+   ],
+   "say": "Computers left the server room almost fifty years ago, and your AI's memory never did."
+  },
+  {
+   "n": 2,
+   "text": "every AI app you use is building a memory of you, and it keeps all of it on a server you'll never see.",
+   "terms": [
+    "records",
+    "filing",
+    "files",
+    "office"
+   ],
+   "things": [
+    "rows of filing cabinets in a records hall",
+    "magnetic tape reels spinning",
+    "clerks filing records out of sight"
+   ],
+   "say": "Every AI app you use is building a memory of you, and it keeps all of it on a server you'll never see."
+  },
+  {
+   "n": 3,
+   "text": "but i think that's backwards, because memory is the most personal thing software keeps.",
+   "terms": [
+    "family",
+    "home movies",
+    "photographs",
+    "memories"
+   ],
+   "things": [
+    "family looking through a photo album",
+    "someone writing in a diary",
+    "family watching home movies"
+   ],
+   "say": "But I think that's backwards, because memory is the most personal thing software keeps."
+  },
+  {
+   "n": 4,
+   "text": "so i built qenlo, the memory for AI apps, and it lives inside your app as one file.",
+   "terms": [
+    "filing",
+    "secretary",
+    "office work",
+    "clerical"
+   ],
+   "things": [
+    "one folder pulled from a drawer",
+    "secretary placing a file in a cabinet",
+    "card in a card index box"
+   ],
+   "say": "So I built qenlo, the memory for AI apps, and it lives inside your app as one file."
+  },
+  {
+   "n": 5,
+   "text": "there's no server to run and no index to build.",
+   "terms": [
+    "library",
+    "libraries",
+    "librarian",
+    "card catalog"
+   ],
+   "things": [
+    "library card catalog drawers",
+    "librarian sorting index cards",
+    "telephone switchboard tangle"
+   ],
+   "say": "There's no server to run and no index to build."
+  },
+  {
+   "n": 6,
+   "text": "simplicity is prerequisite for reliability.",
+   "terms": [
+    "machinery",
+    "gears",
+    "engineering",
+    "craftsmanship"
+   ],
+   "things": [
+    "simple gears turning",
+    "craftsman with a hand tool",
+    "engineer at a drafting table"
+   ],
+   "say": "Simplicity is prerequisite for reliability.",
+   "direction": "slowly, like an old archival recording"
+  },
+  {
+   "n": 7,
+   "text": "and simple turned out to be fast.",
+   "terms": [
+    "speed",
+    "racing",
+    "automobile racing",
+    "streamlined trains"
+   ],
+   "things": [
+    "race car on a track",
+    "streamliner train speeding past",
+    "jet plane taking off"
+   ],
+   "say": "And simple turned out to be fast."
+  },
+  {
+   "n": 8,
+   "text": "it was ready to search in under a second, where the usual index took almost eighty seconds.",
+   "terms": [
+    "time",
+    "clocks",
+    "stopwatch",
+    "timing"
+   ],
+   "things": [
+    "stopwatch being clicked",
+    "clock hands spinning",
+    "man impatiently checking his watch"
+   ],
+   "say": "It was ready to search in under a second, where the usual index took almost eighty seconds."
+  },
+  {
+   "n": 9,
+   "text": "it checks every row, so the answer is exact.",
+   "terms": [
+    "inspection",
+    "quality control",
+    "accounting",
+    "bookkeeping"
+   ],
+   "things": [
+    "inspector checking items on a line",
+    "accountant running a finger down a ledger",
+    "adding machine printing figures"
+   ],
+   "say": "It checks every row, so the answer is exact."
+  },
+  {
+   "n": 10,
+   "text": "and it filters first, which made it about a hundred and eighty times faster than Chroma on my laptop.",
+   "terms": [
+    "sorting",
+    "mail",
+    "post office",
+    "tabulating"
+   ],
+   "things": [
+    "punched-card sorting machine",
+    "mail sorting at a post office",
+    "sieve sorting grain"
+   ],
+   "say": "And it filters first, which made it about a hundred and eighty times faster than Chroma on my laptop."
+  },
+  {
+   "n": 11,
+   "text": "one person built it, it's open source, and the readme lists where it loses, which is kinda the point.",
+   "terms": [
+    "inventors",
+    "workshop",
+    "hobbies",
+    "do-it-yourself"
+   ],
+   "things": [
+    "inventor alone in a workshop",
+    "man at a workbench building something",
+    "hobbyist in a garage"
+   ],
+   "say": "One person built it, it's open source, and the readme lists where it loses, which is kinda the point."
+  },
+  {
+   "n": 12,
+   "text": "now the memory leaves the server room too.",
+   "terms": [
+    "future",
+    "home of tomorrow",
+    "homes",
+    "modern living"
+   ],
+   "things": [
+    "family at home of tomorrow",
+    "person walking out through a door into daylight",
+    "futuristic kitchen/home"
+   ],
+   "say": "Now the memory leaves the server room too."
+  },
+  {
+   "n": 13,
+   "text": "pip install qenlo, the link's in the bio.",
+   "terms": [
+    "typewriter",
+    "typing",
+    "typists",
+    "teletype"
+   ],
+   "things": [
+    "typist at a typewriter",
+    "hands on a teletype keyboard",
+    "close-up of keys being struck"
+   ],
+   "say": "Pip install qenlo, the link's in the bio."
+  }
+ ],
+ "shots": {
+  "01A": {
+   "line": 1,
+   "id": "OnGuard1956",
+   "t": 117.0
+  },
+  "02A": {
+   "line": 2,
+   "id": "Telegram1956",
+   "t": 654.0
+  },
+  "02B": {
+   "line": 2,
+   "id": "Telegram1956",
+   "t": 1014.0
+  },
+  "02C": {
+   "line": 2,
+   "id": "Telegram1956",
+   "t": 1074.0
+  },
+  "03A": {
+   "line": 3,
+   "id": "old_family_album_goes_modern",
+   "t": 297.0
+  },
+  "04A": {
+   "line": 4,
+   "id": "Secretar1947",
+   "t": 57.0
+  },
+  "05A": {
+   "line": 5,
+   "id": "Libraria1947",
+   "t": 177.0
+  },
+  "06A": {
+   "line": 6,
+   "id": "Precisel1937",
+   "t": 207.0
+  },
+  "06B": {
+   "line": 6,
+   "id": "Precisel1937",
+   "t": 387.0
+  },
+  "07A": {
+   "line": 7,
+   "id": "LooktoLo1940",
+   "t": 114.0
+  },
+  "08A": {
+   "line": 8,
+   "id": "TouchofM1961",
+   "t": 96.5
+  },
+  "09A": {
+   "line": 9,
+   "id": "Bookkeep1945",
+   "t": 357.0
+  },
+  "10A": {
+   "line": 10,
+   "id": "Giftsoft1946",
+   "t": 414.0
+  },
+  "10B": {
+   "line": 10,
+   "id": "Giftsoft1946",
+   "t": 594.0
+  },
+  "11A": {
+   "line": 11,
+   "id": "AllAmeri1936",
+   "t": 57.0
+  },
+  "11B": {
+   "line": 11,
+   "id": "AllAmeri1936",
+   "t": 87.0
+  },
+  "12A": {
+   "line": 12,
+   "id": "Designfo1956",
+   "t": 207.0
+  },
+  "13A": {
+   "line": 13,
+   "id": "basic_typing_1",
+   "t": 114.0
+  },
+  "13B": {
+   "line": 13,
+   "id": "basic_typing_1",
+   "t": 594.0
+  }
+ },
+ "plan": {
+  "1": [
+   [
+    "01A",
+    10.0,
+    17.5
+   ]
+  ],
+  "2": [
+   [
+    "02A",
+    9.2,
+    13.4
+   ],
+   [
+    "02B",
+    9.0,
+    12.7
+   ],
+   [
+    "02C",
+    10.5,
+    14.1
+   ]
+  ],
+  "3": [
+   [
+    "03A",
+    8.5,
+    15.5
+   ]
+  ],
+  "4": [
+   [
+    "04A",
+    6.5,
+    15.5
+   ]
+  ],
+  "5": [
+   [
+    "05A",
+    9.5,
+    14.5
+   ]
+  ],
+  "6": [
+   [
+    "06A",
+    10.2,
+    13.2
+   ],
+   [
+    "06B",
+    11.0,
+    12.8
+   ]
+  ],
+  "7": [
+   [
+    "07A",
+    11.65,
+    15.15
+   ]
+  ],
+  "8": [
+   [
+    "08A",
+    8.7,
+    17.2
+   ]
+  ],
+  "9": [
+   [
+    "09A",
+    8.6,
+    13.1
+   ]
+  ],
+  "10": [
+   [
+    "10A",
+    7.8,
+    13.8
+   ],
+   [
+    "10B",
+    8.5,
+    12.0
+   ]
+  ],
+  "11": [
+   [
+    "11A",
+    8.9,
+    15.9
+   ],
+   [
+    "11B",
+    9.5,
+    12.0
+   ]
+  ],
+  "12": [
+   [
+    "12A",
+    9.2,
+    13.2
+   ]
+  ],
+  "13": [
+   [
+    "13A",
+    10.3,
+    12.1
+   ],
+   [
+    "13B",
+    11.0,
+    13.3
+   ]
+  ]
+ },
+ "voice": {
+  "provider": "gateway",
+  "voice": "RFCzmMZyMwlVywrn2RLO",
+  "model": "elevenlabs/eleven-v4",
+  "direction": "calm, unhurried"
+ },
+ "music": {
+  "file": "",
+  "url": "https://archive.org/download/musopen-chopin/Nocturne%20Op.%209%20no.%202%20in%20E%20flat%20major.mp3",
+  "credit": "Chopin, Nocturne Op. 9 No. 2, Musopen recording, CC0 (archive.org/details/musopen-chopin)",
+  "gain_db": -19,
+  "start": 0
+ }
+}
